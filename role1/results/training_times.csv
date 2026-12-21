@@ -1,0 +1,6 @@
+run,seed,time_seconds,time_minutes
+ES,-,69.236,1.15
+PPO scratch,0,266.534,4.44
+PPO scratch,1,249.182,4.15
+ES-pretrained PPO (ES + PPO),0,360.676,6.01
+ES-pretrained PPO (ES + PPO),1,375.118,6.25
