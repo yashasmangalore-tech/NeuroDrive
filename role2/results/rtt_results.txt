@@ -1,0 +1,18 @@
+RTT to 127.0.0.1:53234  (without background traffic)
+  pings sent : 500   lost: 0
+  min        : 0.118 ms
+  average    : 0.267 ms
+  median     : 0.252 ms
+  95th pct   : 0.375 ms
+  max        : 0.790 ms
+  std dev    : 0.069 ms
+
+RTT to 127.0.0.1:53239  (with background traffic)
+  pings sent : 500   lost: 0
+  min        : 0.092 ms
+  average    : 0.274 ms
+  median     : 0.261 ms
+  95th pct   : 0.400 ms
+  max        : 0.609 ms
+  std dev    : 0.072 ms
+
