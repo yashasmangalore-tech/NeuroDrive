@@ -1,6 +1,0 @@
-# Common task requirements.
-# PyTorch is NOT needed for the common task (it is only used later, in Role 1),
-gymnasium>=0.29
-numpy>=1.23
-matplotlib>=3.5
-pygame>=2.1
