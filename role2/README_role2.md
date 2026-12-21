@@ -273,6 +273,17 @@ The measured average RTT increased by 0.007 ms in the background-traffic test. B
 - The custom GLB loader reads mesh geometry and flat material base colours. It does not load image-based GLB textures; the supplied assets should use supported flat material colours unless the loader is extended.
 - The generated arena must use the same seed and scene settings on each client for matching obstacle and booster placement.
 
+
+## Demo
+
+🎥 **Project Demonstration:**  
+[Watch the demo video on Google Drive](https://drive.google.com/file/d/1yljKhchyX_yPyPRw7D64G-5V6Ob-e37u/view?usp=sharing)
+
+## Screenshot of server working
+
+![NeuroDrive Sever Working Screenshot](NeuroDriveServer.png)
+
+
 ## Assignment deliverables / demonstration checklist
 
 - [ ] Show the 3D arena and drivable car.
@@ -286,6 +297,8 @@ The measured average RTT increased by 0.007 ms in the background-traffic test. B
 - [ ] Include screenshots of the game and terminal test results in the final submission.
 
 ---
+
+
 
 **Role:** 2 — 3D Game Development & Networking  
 **Engine:** Ursina  
