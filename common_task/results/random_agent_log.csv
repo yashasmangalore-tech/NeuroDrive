@@ -1,0 +1,13 @@
+episode,reward,length,progress,crashed,stalled
+1,6.932,103,17.962,True,False
+2,1.254,100,12.254,True,False
+3,25.132,486,39.992,True,False
+4,8.638,149,20.128,True,False
+5,1.207,127,12.477,True,False
+6,-2.412,95,8.538,True,False
+7,-4.81,46,5.65,True,False
+8,7.482,157,19.052,True,False
+9,3.422,164,15.062,True,False
+10,-3.345,76,7.415,True,False
+
+average,4.35,150.3
