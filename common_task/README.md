@@ -38,3 +38,9 @@ Outputs go to `results/` (CSV logs, `hill_climb_reward.png`, `best_weights.npy`)
 - **Reset:** `reset(seed=...)` uses only `self.np_random`, so the same seed gives the same start.
 - Rendering only starts with `render_mode="human"`, so training is headless and fast.
 - To play with the exact training step, use `python play.py --dt 0.1` (it looks choppier; the default 1/30 s is smoother).
+
+
+## Demo
+
+🎥 **Project Demonstration:**  
+[Watch the demo video on Google Drive](https://drive.google.com/file/d/1w7ydtD7_UuFNXFOhEuW1pH-FFGIg__g8/view?usp=sharing)
