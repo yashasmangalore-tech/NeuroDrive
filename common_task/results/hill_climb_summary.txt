@@ -1,4 +1,4 @@
-Hill climbing summary (100 iterations, 45 s)
+Hill climbing summary (100 iterations, 22 s)
 Evaluated on 10 unseen seeds
   before training: avg reward   -10.20, avg length   20.0, avg progress    0.0
-  after training : avg reward  3078.20, avg length 1000.0, avg progress 3088.2, avg laps 11.0
+  after training : avg reward  3070.89, avg length 1000.0, avg progress 3080.9, avg laps 10.0
