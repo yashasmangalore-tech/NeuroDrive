@@ -1,0 +1,7 @@
+#Install Pytorch if not already installed
+gymnasium>=0.29
+numpy>=1.23
+matplotlib>=3.5
+pygame>=2.1
+ursina==8.3.0
+stable-baselines3>=2.3
